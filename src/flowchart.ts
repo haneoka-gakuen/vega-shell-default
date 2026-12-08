@@ -219,7 +219,7 @@ export function mountFlowchart(
     const button = document.createElement("button");
     button.type = "button";
     button.textContent =
-      node.visited || node.current ? node.chapter || node.label : `${labels[12]} ${index + 1} · ${labels[3]}`;
+      node.visited || node.current ? node.chapter || node.label : `${labels[12]} ${index + 1}, ${labels[3]}`;
     button.className = node.current ? "is-current" : node.visited ? "is-read" : "is-locked";
     button.addEventListener("click", () => select(node, true));
     chapterButtons.set(node.id, button);

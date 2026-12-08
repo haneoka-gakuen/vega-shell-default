@@ -383,7 +383,7 @@ export function mountDefaultShell(
       game = text("span", snapshot.title, "vega-shell__game-name", false),
       hint = text(
         "span",
-        snapshot.screen === "title" ? "Choose a chapter of your story" : "Esc · Back",
+        snapshot.screen === "title" ? "Choose a chapter of your story" : "Esc, Back",
         "vega-shell__key-hint",
       );
     footer.append(game, hint);

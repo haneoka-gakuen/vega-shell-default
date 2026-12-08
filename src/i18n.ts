@@ -5,7 +5,7 @@ const text: Readonly<Record<string, readonly [string, string, string, string]>> 
   Saved: ["保存済み", "已保存", "已儲存", "저장됨"],
   "Now playing": ["再生中", "正在播放", "正在播放", "재생 중"],
   "Back to game": ["ゲームに戻る", "返回故事", "返回故事", "게임으로 돌아가기"],
-  "Esc · Back": ["Esc · 戻る", "Esc · 返回", "Esc · 返回", "Esc · 돌아가기"],
+  "Esc, Back": ["Esc, 戻る", "Esc, 返回", "Esc, 返回", "Esc, 돌아가기"],
   "Choose a chapter of your story": [
     "新しい物語を始めましょう",
     "开启属于你的故事",
@@ -176,7 +176,7 @@ export function localizeShellControls(root: HTMLElement, language: string): void
       element.dataset.shellUiAria = original;
       element.setAttribute(
         "aria-label",
-        close ? `${shellText("Close", locale)} · ${shellText(close[1]!, locale)}` : shellText(original, locale),
+        close ? `${shellText("Close", locale)}, ${shellText(close[1]!, locale)}` : shellText(original, locale),
       );
     }
   }
