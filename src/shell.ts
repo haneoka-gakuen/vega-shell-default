@@ -297,9 +297,9 @@ export function mountDefaultShell(
       screenChanged = previousScreen !== snapshot.screen,
       locale = shellUiLocale(snapshot.settings.uiLanguage, document);
     if (openNow && previousScreen === "game") previousFocus = document.activeElement as HTMLElement | null;
-    root.dataset.screen = snapshot.screen;
-    root.lang = locale;
-    root.hidden = !openNow;
+    if (root.dataset.screen !== snapshot.screen) root.dataset.screen = snapshot.screen;
+    if (root.lang !== locale) root.lang = locale;
+    if (root.hidden !== !openNow) root.hidden = !openNow;
     host.classList.toggle("vega-shell-host--active", openNow);
     setInert(openNow);
     if (!openNow) {
